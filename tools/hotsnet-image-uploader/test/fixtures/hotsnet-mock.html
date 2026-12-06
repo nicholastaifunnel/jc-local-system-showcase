@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <title>Hotsnet mock</title>
+    <style>
+      #edit-page { display: none; }
+      .ck-hidden { display: none; }
+      .thumbnail { width: 80px; height: 80px; background-image: url('https://cdn.example.test/before.jpg'); }
+    </style>
+  </head>
+  <body>
+    <input type="password" style="display:none" aria-hidden="true" />
+    <main id="list-page">
+      <input name="txtProdName" placeholder="商品名称 or 商品序号" />
+      <button id="query">查詢</button>
+      <table role="grid">
+        <thead><tr><th>商品名称</th><th>动作</th></tr></thead>
+        <tbody>
+          <tr data-code="A6103">
+            <td>A6103 纯水湿巾</td>
+            <td><div class="thumbnail" aria-label="商品主图"></div></td>
+            <td>
+              <button title="入库">入库</button>
+              <button title="下架">下架</button>
+              <button title="编辑" id="edit">编辑</button>
+              <button title="刪除">刪除</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </main>
+    <main id="edit-page">
+      <label>商品序号 <input id="serial_no" value="" /></label>
+      <label>建立规格 <input name="inventories_item_name[]" value="A6103" /></label>
+      <div><div class="thumbnail"></div><input id="pict" name="pict" type="file" /></div>
+      <input class="ck-hidden" type="file" accept="image/jpeg,image/png" multiple />
+      <button id="save">编辑储存</button>
+    </main>
+    <script>
+      window.saveClickCount = 0;
+      window.editClickCount = 0;
+      document.querySelector('#query').addEventListener('click', () => {
+        const query = document.querySelector('[name=txtProdName]').value.trim();
+        for (const row of document.querySelectorAll('tbody tr')) {
+          row.hidden = !row.dataset.code.includes(query);
+        }
+      });
+      document.querySelector('#edit').addEventListener('click', () => {
+        window.editClickCount += 1;
+        document.querySelector('#list-page').style.display = 'none';
+        document.querySelector('#edit-page').style.display = 'block';
+      });
+      document.querySelector('#save').addEventListener('click', () => {
+        window.saveClickCount += 1;
+      });
+    </script>
+  </body>
+</html>

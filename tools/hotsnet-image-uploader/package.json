@@ -1,0 +1,21 @@
+{
+  "name": "jc-hotsnet-image-uploader",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "JC Local System Phase 1 controlled Hotsnet product image uploader",
+  "scripts": {
+    "preflight": "node src/cli.mjs preflight",
+    "dry-run": "node src/cli.mjs run --dry-run",
+    "upload": "node src/cli.mjs run --upload",
+    "verify-existing": "node src/cli.mjs verify-existing",
+    "test": "node --test --test-concurrency=1 test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "playwright": "^1.58.0",
+    "sharp": "^0.35.3"
+  }
+}

@@ -1,0 +1,8 @@
+import { botProductList, rejectBotWrite } from '@/lib/bot-product-api';
+
+export const runtime = 'nodejs';
+export function GET(request: Request) { return botProductList(request, true); }
+export const POST = rejectBotWrite;
+export const PATCH = rejectBotWrite;
+export const PUT = rejectBotWrite;
+export const DELETE = rejectBotWrite;

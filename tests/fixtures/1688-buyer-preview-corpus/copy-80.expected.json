@@ -1,0 +1,84 @@
+{
+  "orderNumber": "512900000000000080",
+  "trackingNumbers": [
+    "TESTTRACK000080"
+  ],
+  "products": [
+    {
+      "sequence": 1,
+      "rawSku": "yxmg-05",
+      "normalizedSku": "yxmg-05",
+      "quantity": 100,
+      "unitPrice": 0.28,
+      "discount": 0.04,
+      "amount": 27.96
+    },
+    {
+      "sequence": 2,
+      "rawSku": "xkslopdyx",
+      "normalizedSku": "xkslopdyx",
+      "quantity": 120,
+      "unitPrice": 0.57,
+      "discount": 0.09,
+      "amount": 68.31
+    },
+    {
+      "sequence": 3,
+      "rawSku": "623khw",
+      "normalizedSku": "623khw",
+      "quantity": 120,
+      "unitPrice": 0.62,
+      "discount": 0.1,
+      "amount": 74.3
+    },
+    {
+      "sequence": 4,
+      "rawSku": "xmxpz-sj02",
+      "normalizedSku": "xmxpz-sj02",
+      "quantity": 120,
+      "unitPrice": 0.52,
+      "discount": 0.08,
+      "amount": 62.32
+    },
+    {
+      "sequence": 5,
+      "rawSku": "24rcypdtz-sjyh",
+      "normalizedSku": "24rcypdtz-sjyh",
+      "quantity": 100,
+      "unitPrice": 1,
+      "discount": 0.13,
+      "amount": 99.87
+    },
+    {
+      "sequence": 6,
+      "rawSku": "mnhdxpz",
+      "normalizedSku": "mnhdxpz",
+      "quantity": 120,
+      "unitPrice": 0.72,
+      "discount": 0.12,
+      "amount": 86.28
+    },
+    {
+      "sequence": 7,
+      "rawSku": "xwcq-sj",
+      "normalizedSku": "xwcq-sj",
+      "quantity": 100,
+      "unitPrice": 0.35,
+      "discount": 0.05,
+      "amount": 34.95
+    },
+    {
+      "sequence": 8,
+      "rawSku": "mnfzpt-sj",
+      "normalizedSku": "mnfzpt-sj",
+      "quantity": 100,
+      "unitPrice": 0.14,
+      "discount": 0.01,
+      "amount": 14.01
+    }
+  ],
+  "productCount": 8,
+  "quantitySum": 880,
+  "declaredTotal": 880,
+  "completeness": "complete"
+}

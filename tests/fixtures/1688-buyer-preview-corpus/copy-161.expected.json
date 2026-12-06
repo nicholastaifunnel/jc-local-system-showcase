@@ -1,0 +1,48 @@
+{
+  "orderNumber": "512900000000000161",
+  "trackingNumbers": [
+    "TESTTRACK000161"
+  ],
+  "products": [
+    {
+      "sequence": 1,
+      "rawSku": "HC2-5.2",
+      "normalizedSku": "HC2-5.2",
+      "quantity": 20,
+      "unitPrice": 7.5,
+      "discount": 10,
+      "amount": 140
+    },
+    {
+      "sequence": 2,
+      "rawSku": "HC2-5.4",
+      "normalizedSku": "HC2-5.4",
+      "quantity": 20,
+      "unitPrice": 7.5,
+      "discount": 10,
+      "amount": 140
+    },
+    {
+      "sequence": 3,
+      "rawSku": "HC2-4.3",
+      "normalizedSku": "HC2-4.3",
+      "quantity": 20,
+      "unitPrice": 7.5,
+      "discount": 10,
+      "amount": 140
+    },
+    {
+      "sequence": 4,
+      "rawSku": "HC1-4.4",
+      "normalizedSku": "HC1-4.4",
+      "quantity": 20,
+      "unitPrice": 7.5,
+      "discount": 10,
+      "amount": 140
+    }
+  ],
+  "productCount": 4,
+  "quantitySum": 80,
+  "declaredTotal": 80,
+  "completeness": "complete"
+}

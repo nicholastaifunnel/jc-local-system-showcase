@@ -1,0 +1,84 @@
+{
+  "orderNumber": "512900000000000029",
+  "trackingNumbers": [
+    "TESTTRACK000029"
+  ],
+  "products": [
+    {
+      "sequence": 1,
+      "rawSku": null,
+      "normalizedSku": null,
+      "quantity": 40,
+      "unitPrice": 2.21,
+      "discount": 0,
+      "amount": 88.4
+    },
+    {
+      "sequence": 2,
+      "rawSku": null,
+      "normalizedSku": null,
+      "quantity": 40,
+      "unitPrice": 2.21,
+      "discount": 0,
+      "amount": 88.4
+    },
+    {
+      "sequence": 3,
+      "rawSku": null,
+      "normalizedSku": null,
+      "quantity": 40,
+      "unitPrice": 1.92,
+      "discount": 0,
+      "amount": 76.8
+    },
+    {
+      "sequence": 4,
+      "rawSku": null,
+      "normalizedSku": null,
+      "quantity": 10,
+      "unitPrice": 8.7,
+      "discount": 0,
+      "amount": 87
+    },
+    {
+      "sequence": 5,
+      "rawSku": null,
+      "normalizedSku": null,
+      "quantity": 10,
+      "unitPrice": 8.7,
+      "discount": 0,
+      "amount": 87
+    },
+    {
+      "sequence": 6,
+      "rawSku": null,
+      "normalizedSku": null,
+      "quantity": 40,
+      "unitPrice": 2.53,
+      "discount": 0,
+      "amount": 101.2
+    },
+    {
+      "sequence": 7,
+      "rawSku": null,
+      "normalizedSku": null,
+      "quantity": 40,
+      "unitPrice": 2.53,
+      "discount": 0,
+      "amount": 101.2
+    },
+    {
+      "sequence": 8,
+      "rawSku": null,
+      "normalizedSku": null,
+      "quantity": 40,
+      "unitPrice": 1.1,
+      "discount": 0,
+      "amount": 44
+    }
+  ],
+  "productCount": 8,
+  "quantitySum": 260,
+  "declaredTotal": 260,
+  "completeness": "complete"
+}

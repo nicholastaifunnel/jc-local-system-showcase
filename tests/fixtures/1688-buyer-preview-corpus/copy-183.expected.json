@@ -1,0 +1,30 @@
+{
+  "orderNumber": "512900000000000183",
+  "trackingNumbers": [
+    "TESTTRACK000183"
+  ],
+  "products": [
+    {
+      "sequence": 1,
+      "rawSku": "#523262",
+      "normalizedSku": "#523262",
+      "quantity": 20,
+      "unitPrice": 5.6,
+      "discount": 16,
+      "amount": 96
+    },
+    {
+      "sequence": 2,
+      "rawSku": "#523262",
+      "normalizedSku": "#523262",
+      "quantity": 20,
+      "unitPrice": 5.6,
+      "discount": 16,
+      "amount": 96
+    }
+  ],
+  "productCount": 2,
+  "quantitySum": 40,
+  "declaredTotal": 40,
+  "completeness": "complete"
+}

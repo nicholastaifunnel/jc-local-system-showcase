@@ -1,0 +1,6 @@
+// Public 1688 UI camera icon, not a customer/product image.
+// Exact 345-byte GIF matched in the incident browser cache (2026-10-21).
+export const snapshotCamera = Buffer.from(
+  "R0lGODlhFQAQANUAAGyo5QCH3C9hla/V+4O89QAvd0aR3jyO387l/aLO+h52zhFcp2un5Kurq+Px/gBDenq073Kt6gVmyNTo/QBjqP//AMji/cbh/KDN+gBZuIbC/ojA+QFCqABs2/8AAJzN/gD/QqfR+kai/X+4883m/gBNxwA/i+n0/gA1agCg/////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAVABAAAAZ2QJVwSCwaj8ikcslcpp5Q6LBgLKVO2Gw2pToojJ2AQ0BuNMiOwMLyLWYCE4FBaKhPAiRNm2gKIBAXIRgJhAgBHyISRxQDHCAeFQOSAxQbB4pGDwQEEAwAnxEEDwUHC0com52fABEjKCoFpqcotLW0U025urtIQQA7",
+  "base64"
+);

@@ -1,0 +1,174 @@
+{
+  "orderNumber": "512900000000000025",
+  "trackingNumbers": [
+    "TESTTRACK000025"
+  ],
+  "products": [
+    {
+      "sequence": 1,
+      "rawSku": "CMLT000319-0",
+      "normalizedSku": "CMLT000319-0",
+      "quantity": 15,
+      "unitPrice": 1.05,
+      "discount": 0,
+      "amount": 15.75
+    },
+    {
+      "sequence": 2,
+      "rawSku": "CMLT000319-0",
+      "normalizedSku": "CMLT000319-0",
+      "quantity": 15,
+      "unitPrice": 1.05,
+      "discount": 0,
+      "amount": 15.75
+    },
+    {
+      "sequence": 3,
+      "rawSku": "CMLT000319-0",
+      "normalizedSku": "CMLT000319-0",
+      "quantity": 15,
+      "unitPrice": 1.05,
+      "discount": 0,
+      "amount": 15.75
+    },
+    {
+      "sequence": 4,
+      "rawSku": "CMLT000319-0",
+      "normalizedSku": "CMLT000319-0",
+      "quantity": 15,
+      "unitPrice": 1.05,
+      "discount": 0,
+      "amount": 15.75
+    },
+    {
+      "sequence": 5,
+      "rawSku": "CMLT000319-0",
+      "normalizedSku": "CMLT000319-0",
+      "quantity": 15,
+      "unitPrice": 1.05,
+      "discount": 0,
+      "amount": 15.75
+    },
+    {
+      "sequence": 6,
+      "rawSku": "CMLT000319-0",
+      "normalizedSku": "CMLT000319-0",
+      "quantity": 15,
+      "unitPrice": 1.05,
+      "discount": 0,
+      "amount": 15.75
+    },
+    {
+      "sequence": 7,
+      "rawSku": "ZZ0001",
+      "normalizedSku": "ZZ0001",
+      "quantity": 15,
+      "unitPrice": 5.4,
+      "discount": 0,
+      "amount": 81
+    },
+    {
+      "sequence": 8,
+      "rawSku": "CMLT000350-0",
+      "normalizedSku": "CMLT000350-0",
+      "quantity": 8,
+      "unitPrice": 1.7,
+      "discount": 0,
+      "amount": 13.6
+    },
+    {
+      "sequence": 9,
+      "rawSku": "CMLT000350-0",
+      "normalizedSku": "CMLT000350-0",
+      "quantity": 8,
+      "unitPrice": 1.7,
+      "discount": 0,
+      "amount": 13.6
+    },
+    {
+      "sequence": 10,
+      "rawSku": "CMLT000350-0",
+      "normalizedSku": "CMLT000350-0",
+      "quantity": 8,
+      "unitPrice": 1.7,
+      "discount": 0,
+      "amount": 13.6
+    },
+    {
+      "sequence": 11,
+      "rawSku": "CMLT000350-0",
+      "normalizedSku": "CMLT000350-0",
+      "quantity": 8,
+      "unitPrice": 1.7,
+      "discount": 0,
+      "amount": 13.6
+    },
+    {
+      "sequence": 12,
+      "rawSku": "CMLT000350-0",
+      "normalizedSku": "CMLT000350-0",
+      "quantity": 8,
+      "unitPrice": 1.7,
+      "discount": 0,
+      "amount": 13.6
+    },
+    {
+      "sequence": 13,
+      "rawSku": "CMLT000350-0",
+      "normalizedSku": "CMLT000350-0",
+      "quantity": 8,
+      "unitPrice": 1.7,
+      "discount": 0,
+      "amount": 13.6
+    },
+    {
+      "sequence": 14,
+      "rawSku": "CMLT000356-0",
+      "normalizedSku": "CMLT000356-0",
+      "quantity": 15,
+      "unitPrice": 0.9,
+      "discount": 0,
+      "amount": 13.5
+    },
+    {
+      "sequence": 15,
+      "rawSku": "CMLT000356-0",
+      "normalizedSku": "CMLT000356-0",
+      "quantity": 15,
+      "unitPrice": 0.9,
+      "discount": 0,
+      "amount": 13.5
+    },
+    {
+      "sequence": 16,
+      "rawSku": "CMLT000356-0",
+      "normalizedSku": "CMLT000356-0",
+      "quantity": 15,
+      "unitPrice": 0.9,
+      "discount": 0,
+      "amount": 13.5
+    },
+    {
+      "sequence": 17,
+      "rawSku": "CMLT000356-0",
+      "normalizedSku": "CMLT000356-0",
+      "quantity": 15,
+      "unitPrice": 0.9,
+      "discount": 0,
+      "amount": 13.5
+    },
+    {
+      "sequence": 18,
+      "rawSku": "CMLT000356-0",
+      "normalizedSku": "CMLT000356-0",
+      "quantity": 15,
+      "unitPrice": 0.9,
+      "discount": 0,
+      "amount": 13.5
+    }
+  ],
+  "productCount": 18,
+  "quantitySum": 228,
+  "declaredTotal": 228,
+  "completeness": "complete"
+}

@@ -1,0 +1,57 @@
+{
+  "orderNumber": "512900000000000031",
+  "trackingNumbers": [
+    "TESTTRACK000031"
+  ],
+  "products": [
+    {
+      "sequence": 1,
+      "rawSku": null,
+      "normalizedSku": null,
+      "quantity": 240,
+      "unitPrice": 0.6,
+      "discount": 0.68,
+      "amount": 143.32
+    },
+    {
+      "sequence": 2,
+      "rawSku": null,
+      "normalizedSku": null,
+      "quantity": 120,
+      "unitPrice": 1.25,
+      "discount": 0.71,
+      "amount": 149.29
+    },
+    {
+      "sequence": 3,
+      "rawSku": null,
+      "normalizedSku": null,
+      "quantity": 120,
+      "unitPrice": 0.62,
+      "discount": 0.35,
+      "amount": 74.05
+    },
+    {
+      "sequence": 4,
+      "rawSku": null,
+      "normalizedSku": null,
+      "quantity": 120,
+      "unitPrice": 0.6,
+      "discount": 0.34,
+      "amount": 71.66
+    },
+    {
+      "sequence": 5,
+      "rawSku": "--",
+      "normalizedSku": null,
+      "quantity": 120,
+      "unitPrice": 0.6,
+      "discount": 0.32,
+      "amount": 71.68
+    }
+  ],
+  "productCount": 5,
+  "quantitySum": 720,
+  "declaredTotal": 720,
+  "completeness": "complete"
+}

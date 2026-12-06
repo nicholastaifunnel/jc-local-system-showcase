@@ -1,0 +1,11 @@
+{
+  "mode": "fixture",
+  "serviceTokenHeader": "",
+  "accountId": "REPLACE_ACCOUNT_ID",
+  "zoneId": "REPLACE_ZONE_ID",
+  "appId": "REPLACE_ACCESS_APP_UUID",
+  "audience": "REPLACE_ACCESS_APPLICATION_AUD",
+  "teamName": "REPLACE_TEAM_SUBDOMAIN",
+  "tunnelId": "REPLACE_DEDICATED_LOCAL_TUNNEL_UUID",
+  "serviceTokenId": "REPLACE_MUSE_SERVICE_TOKEN_UUID"
+}

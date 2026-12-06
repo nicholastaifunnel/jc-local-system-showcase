@@ -1,0 +1,39 @@
+{
+  "name": "jc-1688-order-collector",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone, user-triggered 1688 shipped-order collector for JC Local System",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "tsx src/collector-cli.ts",
+    "start": "node dist/src/collector-cli.js",
+    "reset:data": "node dist/src/reset-data-cli.js",
+    "reset:zero": "node dist/src/reset-zero-cli.js",
+    "build": "tsc -p tsconfig.json && node scripts/write-build-info.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint src tests playwright.config.ts",
+    "test": "vitest run --config vitest.config.ts",
+    "test:integration": "vitest run --config vitest.integration.config.ts --maxWorkers=1",
+    "test:e2e": "playwright test -c playwright.config.ts",
+    "verify": "npm run lint && npm run typecheck && npm run test && npm run test:integration && npm run test:e2e && npm run build"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.11.1",
+    "pdf-parse": "^2.4.5",
+    "playwright": "^1.61.1",
+    "sharp": "^0.35.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^20",
+    "eslint": "^9",
+    "tsx": "^4.23.0",
+    "typescript": "^5",
+    "typescript-eslint": "^8.63.0",
+    "vitest": "^4.1.10"
+  }
+}
